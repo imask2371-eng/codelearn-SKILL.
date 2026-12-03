@@ -1,0 +1,12 @@
+{
+  "name": "codelearn-skill",
+  "description": "Figma-дағы дизайнға арналған плагиндерім",
+  "owner": { "name": "imask2371-eng" },
+  "plugins": [
+    {
+      "name": "codelearn",
+      "source": "./plugins/codelearn",
+      "description": "CodeLearn дизайн-жүйесі: Figma-да макет жинау ережелері, компоненттер каталогы, Light/Dark токендер"
+    }
+  ]
+}
