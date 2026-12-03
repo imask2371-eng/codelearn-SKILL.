@@ -1,0 +1,7 @@
+{
+  "name": "codelearn",
+  "description": "CodeLearn дизайн-жүйесі: Figma-да макет жинау ережелері, компоненттер каталогы, Light/Dark токендер",
+  "version": "1.0.0",
+  "author": { "name": "imask2371-eng" },
+  "keywords": ["figma", "design-system", "codelearn"]
+}
